@@ -1,0 +1,29 @@
+{
+    "NavAgent": {
+        "checkpoints": [
+            {
+                "steps": 300052,
+                "file_path": "results/ppo_beta1e-3/NavAgent/NavAgent-300052.onnx",
+                "reward": 11.032075007135669,
+                "creation_time": 1796144912.806463,
+                "auxillary_file_paths": [
+                    "results/ppo_beta1e-3/NavAgent/NavAgent-300052.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 300052,
+            "file_path": "results/ppo_beta1e-3/NavAgent.onnx",
+            "reward": 11.032075007135669,
+            "creation_time": 1796144912.806463,
+            "auxillary_file_paths": [
+                "results/ppo_beta1e-3/NavAgent/NavAgent-300052.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.2.2"
+    }
+}
