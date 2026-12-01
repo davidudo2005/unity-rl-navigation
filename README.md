@@ -29,5 +29,4 @@ Baseline plus one-at-a-time changes to learning rate, entropy coefficient, disco
 - Unity 6 (6000.x) with ML-Agents package 4.x
 - Python 3.10.12, mlagents 1.1.0
 
-## Demo
-Select the Agent, set Behavior Parameters > Behavior Type to Inference Only, assign the .onnx model, and press Play.
+
