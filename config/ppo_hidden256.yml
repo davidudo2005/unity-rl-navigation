@@ -1,0 +1,23 @@
+behaviors:
+  NavAgent:                  # must match Behavior Name in Unity
+    trainer_type: ppo
+    hyperparameters:
+      batch_size: 256
+      buffer_size: 2560
+      learning_rate: 3.0e-4
+      beta: 5.0e-3           # entropy bonus
+      epsilon: 0.2           # PPO clip range
+      lambd: 0.95            # GAE lambda
+      num_epoch: 3
+      learning_rate_schedule: linear
+    network_settings:
+      normalize: true
+      hidden_units: 256
+      num_layers: 2
+    reward_signals:
+      extrinsic:
+        gamma: 0.99          # discount factor
+        strength: 1.0
+    time_horizon: 64
+    max_steps: 300000
+    summary_freq: 10000
