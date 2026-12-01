@@ -13,3 +13,5 @@ UserSettings/
 *.slnx
 results/**/*.pt
 results/**/checkpoint.pth
+.vscode/
+Recordings/
